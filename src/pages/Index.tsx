@@ -41,7 +41,7 @@ const Index = () => {
       <div className="px-4 py-14 min-w-[70%]">
         <div className="text-center mb-12">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-[100%] bg-gradient-primary mb-4 ">
-            <Shield className="h-8 w-8 text-white" />
+            <Shield className="h-8 w-8 text-white " />
           </div>
           <h1 className="text-4xl font-bold text-foreground mb-3">
             File Detection System
@@ -140,7 +140,7 @@ const Index = () => {
         {inputMethod && (
           <div className="mt-8 text-center">
             <p className="text-sm text-muted-foreground">
-              Supported formats: {ACCEPTED_EXTENSIONS.join(", ")} • Maximum size: {MAX_FILE_SIZE_MB}MB
+              Supported formats: {accepted_extensions.join(", ")} • Maximum size: {max_file_size}MB
             </p>
           </div>
         )}
